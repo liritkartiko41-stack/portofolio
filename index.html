@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lirit Kartiko Wati - Portfolio</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#050a18] text-white overflow-x-hidden">
+<div class="meteor-container">
+        <div class="meteor"></div>
+        <div class="meteor"></div>
+        <div class="meteor"></div>
+        <div class="meteor"></div>
+        <div class="meteor"></div>
+        <div class="meteor"></div>
+    </div>
+    <nav class="fixed top-0 w-full z-[100] px-6 py-6 md:px-24 flex justify-between items-center bg-[#050a18]/80 backdrop-blur-md border-b border-white/5">
+        <div class="text-2xl font-bold tracking-tighter">Lirit <span class="text-blue-500">Kartiko</span></div>
+        <ul class="hidden md:flex space-x-10 text-gray-400 font-medium">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#portfolio" class="nav-link">Portofolio</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="min-h-screen pt-32 px-6 md:px-24 flex items-center section-target">
+        <div class="flex flex-col md:flex-row items-center justify-between w-full">
+            <div class="md:w-3/5" data-aos="fade-right">
+                <h2 class="text-blue-400 font-mono mb-2 tracking-widest text-sm uppercase">portfolio</h2>
+                <h1 class="text-6xl md:text-8xl font-black mb-6 leading-tight">Digital <br> <span class="text-blue-600">Creator</span></h1>
+                <p class="text-gray-400 text-lg mb-10 max-w-lg">Hi, I'm Lirit. Accounting student at UPN Veteran Jawa Timur who loves turning financial data and creative ideas into engaging digital content.</p>
+                <a href="#portfolio" class="inline-block bg-blue-600 hover:bg-blue-700 px-10 py-4 rounded-xl font-bold transition-all shadow-glow">Explore Work</a>
+            </div>
+            <div class="md:w-1/3 mt-16 md:mt-0" data-aos="zoom-in">
+                <div class="glass-card p-10 rounded-[2.5rem] border border-white/10 text-center shadow-glow">
+                    <div class="loader-circle mx-auto"></div>
+                    <p class="mt-8 font-mono text-xs text-blue-400 tracking-[0.4em]">SYSTEM ACTIVE</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="min-h-screen pt-32 px-6 md:px-24 flex flex-col justify-center section-target">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-blue-500 text-4xl font-black mb-4 uppercase tracking-widest">About Me</h2>
+            <div class="h-1 w-20 bg-blue-600 mx-auto rounded-full"></div>
+        </div>
+        <div class="flex flex-col md:flex-row items-center gap-16 relative">
+            <div class="md:w-1/2" data-aos="fade-right">
+                <h3 class="text-blue-400 text-2xl font-bold mb-2">Hello, I'm</h3>
+                <h2 class="text-5xl font-black mb-8 leading-tight">Lirit Kartiko Wati</h2>
+                <p class="text-gray-400 text-lg leading-relaxed mb-10">
+                    I am an Accounting student at UPN Veteran Jawa Timur with a knack for digital creation. While my core focus is financial and analytical, I enjoy bringing ideas to life using tools like Canva, CapCut, and Pixellab for social media content and visual design.
+                    <span class="text-blue-400 block mt-4 font-bold italic text-sm">learning & creating</span>
+                </p>
+               <a href="cv_lirit_kartiko.pdf.pdf" download="cv_lirit_kartiko.pdf.pdf" class="bg-blue-600 text-white px-8 py-3 rounded-xl font-bold shadow-glow hover:scale-105 transition inline-block text-center">Download CV</a>
+            </div>
+            <div class="md:w-1/2 flex justify-center min-h-[400px] relative">
+               <div id="draggable-photo" class="photo-wrapper cursor-move absolute shadow-[0_0_50px_rgba(59,130,246,0.8)] rounded-full">
+                    <div class="photo-glow"></div>
+                  <img src="lirit.jpg.jpeg" alt="Lirit" class="profile-img pointer-events-none">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="min-h-screen pt-32 px-6 md:px-24 section-target">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-blue-500 text-5xl font-black mb-4">Portfolio Showcase</h2>
+            <p class="text-gray-500">Karya pilihan dalam desain, editing, dan pengembangan.</p>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-8 mb-20" data-aos="fade-up">
+            <button class="filter-box active" onclick="loadContent('project')">Project</button>
+            <button class="filter-box" onclick="loadContent('design')">Design</button>
+            <button class="filter-box" onclick="loadContent('video')">Video</button>
+        </div>
+
+        <div id="grid-content" class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-32">
+            </div>
+    </section>
+
+    <footer id="contact" class="py-24 border-t border-white/5 bg-[#030712] text-center section-target">
+        <div data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-10">Get In Touch</h2>
+   <div class="flex justify-center space-x-12 text-3xl text-blue-500 mb-12">
+    <a href="https://instagram.com/liritkartikowt_" target="_blank" rel="noopener noreferrer" class="hover:text-white transition hover:scale-125 inline-block"><i class="fab fa-instagram"></i></a>
+    
+    <a href="https://linkedin.com/in/lirit-kartiko-wati" target="_blank" rel="noopener noreferrer" class="hover:text-white transition hover:scale-125 inline-block"><i class="fab fa-linkedin"></i></a>
+    
+    <a href="https://github.com/username_github_kamu" target="_blank" rel="noopener noreferrer" class="hover:text-white transition hover:scale-125 inline-block"><i class="fab fa-github"></i></a>
+</div>
+            <p class="text-gray-600 font-mono text-sm tracking-widest">© 2026 LIRIT KARTIKO WATI</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
